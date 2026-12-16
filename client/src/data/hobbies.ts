@@ -102,16 +102,16 @@ export const HOBBIES: HobbyCard[] = [
   {
     id: "games-curiosities",
     index: "H—05",
-    category: "Play & Curiosities",
-    title: "Games & Weekend Tinkering",
+    category: "Games",
+    title: "Favorite Games",
     icon: "gamepad",
     description:
-      "Strategy games, creative side hobbies, travel spots around Ontario, or anything else I want to share here.",
+      "Story-driven worlds with sharp atmosphere, memorable characters, and cinematic pacing.",
     items: [
-      "Add a favorite video or board game",
-      "Add a weekend hobby or activity",
-      "Add a place or curiosity you love",
+      "Alan Wake 2",
+      "Spider-Man Trilogy",
+      "Mafia",
     ],
-    isPlaceholder: true,
+    isPlaceholder: false,
   },
 ];
