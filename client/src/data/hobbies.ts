@@ -57,17 +57,17 @@ export const HOBBIES: HobbyCard[] = [
   {
     id: "football",
     index: "H—02",
-    category: "Sports & Tactics",
-    title: "Football & Match Analytics",
+    category: "Football",
+    title: "Football & Match Classics",
     icon: "trophy",
     description:
-      "Following football tactics, memorable matches, and the analytics behind how teams create quality chances.",
+      "Following expressive attacking football, playmaking vision, and the analytics behind creating high-quality chances.",
     items: [
-      "Add your favorite club / national team",
-      "Add a memorable match or player",
-      "Add a favorite tactical note or sport",
+      "Arsenal FC",
+      "Mesut Özil",
+      "FIFA World Cup 2010 — Best Tournament",
     ],
-    isPlaceholder: true,
+    isPlaceholder: false,
   },
   {
     id: "reading",
