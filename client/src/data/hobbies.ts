@@ -72,17 +72,17 @@ export const HOBBIES: HobbyCard[] = [
   {
     id: "reading",
     index: "H—03",
-    category: "Literature & Poetry",
-    title: "Books, Essays & Verse",
+    category: "Literature",
+    title: "Favorite Books",
     icon: "book",
     description:
-      "Reading list spanning Persian and English poetry, science essays, and fiction that shaped how I think.",
+      "Novels and novellas that stayed with me—from biting dark historical fiction to stark psychological classics.",
     items: [
-      "Add a favorite poetry collection",
-      "Add a non-fiction or CS book",
-      "Add what you are reading now",
+      "Eat Him If You Like (Mangez-le si vous voulez) — Jean Teulé",
+      "Hollywood — Charles Bukowski",
+      "The Devil (Дьявол / Dyavol) — Leo Tolstoy",
     ],
-    isPlaceholder: true,
+    isPlaceholder: false,
   },
   {
     id: "music",
