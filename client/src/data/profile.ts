@@ -28,6 +28,11 @@ export const PROFILE = {
   githubHandle: "@Masseinull",
   domain: "masseinull.github.io",
 
+  // Minimal editorial portrait (stored in `client/public/portrait.webp`)
+  // Set `portraitUrl: ""` to hide the photo anytime.
+  portraitUrl: "/portrait.webp",
+  portraitAlt: "Portrait of Mohammadhossein (Mehrshad) Arsalan",
+
   // Hero eyebrow and headline copy
   eyebrow: "Hamilton, ON  ·  MSc Computer Science @ McMaster  ·  Co-op @ Ericsson",
   roleTitle: "AI Researcher & Software Systems Engineer",

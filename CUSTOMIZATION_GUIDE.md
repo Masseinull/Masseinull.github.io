@@ -25,6 +25,7 @@ Your portfolio is organized so that **every text entry, project, hobby card, and
 
 ### A. Profile, Bio, Status & CV Download (`client/src/data/profile.ts`)
 Open `client/src/data/profile.ts` and edit any field in the `PROFILE` object:
+- **Portrait photo**: Replace `client/public/portrait.webp` with a new square image (or set `portraitUrl: ""` in `profile.ts` to hide it).
 - **Hero text**: Update `eyebrow`, `roleTitle`, `headlineLead`, `headlineEmphasis`, and `bio`.
 - **Dossier ledger (right-side hero card)**: Add, edit, or reorder objects in `dossier` (`label`, `value`, `detail`).
 - **Active status badge**: Toggle `status.active` (`true`/`false`) or update `status.label`.

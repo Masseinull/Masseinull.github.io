@@ -132,19 +132,37 @@ export function HeroSection() {
             aria-label="Profile dossier summary"
             className="lg:col-span-5 rounded-sm border border-border bg-card/70 p-6 sm:p-7"
           >
-            <div className="flex items-center justify-between border-b border-border pb-3.5 mb-4">
-              <span className="font-meta text-[11px] uppercase text-muted-foreground">
-                DOSSIER · INDEX
-              </span>
-              {PROFILE.status.active && (
-                <span className="inline-flex items-center gap-2 font-meta text-[11px] text-foreground">
-                  <span className="relative flex h-2 w-2">
-                    <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-60" />
-                    <span className="relative inline-flex rounded-full h-2 w-2 bg-primary" />
-                  </span>
-                  <span>Active Co-op</span>
-                </span>
+            <div className="flex items-center gap-4 border-b border-border pb-4 mb-4">
+              {PROFILE.portraitUrl && (
+                <div className="h-[74px] w-[74px] sm:h-[82px] sm:w-[82px] shrink-0 overflow-hidden rounded-sm border border-border bg-muted">
+                  <img
+                    src={PROFILE.portraitUrl}
+                    alt={PROFILE.portraitAlt}
+                    width={164}
+                    height={164}
+                    loading="eager"
+                    decoding="async"
+                    className="h-full w-full object-cover object-top"
+                  />
+                </div>
               )}
+              <div className="min-w-0 flex-1">
+                <span className="block font-meta text-[10.5px] uppercase text-muted-foreground">
+                  DOSSIER · INDEX
+                </span>
+                <p className="mt-0.5 font-editorial text-lg leading-snug text-foreground truncate">
+                  {PROFILE.preferredName} {PROFILE.lastName}
+                </p>
+                {PROFILE.status.active && (
+                  <span className="mt-1.5 inline-flex items-center gap-2 font-meta text-[11px] text-foreground">
+                    <span className="relative flex h-2 w-2">
+                      <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-60" />
+                      <span className="relative inline-flex rounded-full h-2 w-2 bg-primary" />
+                    </span>
+                    <span>Active Co-op</span>
+                  </span>
+                )}
+              </div>
             </div>
 
             <dl className="divide-y divide-border/80">
