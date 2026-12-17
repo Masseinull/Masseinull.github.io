@@ -87,17 +87,18 @@ export const HOBBIES: HobbyCard[] = [
   {
     id: "music",
     index: "H—04",
-    category: "Soundtrack",
-    title: "Music & Focus Playlists",
+    category: "Music",
+    title: "Music, Lyrics & DJing",
     icon: "music",
     description:
-      "Albums, instrumental soundtracks, and artists that keep me company during deep research and coding sessions.",
+      "From classic and new-wave Persian hip-hop to nostalgic Persian records—plus writing Persian rap verses and practicing DJ sets on the side.",
     items: [
-      "Add a favorite album or artist",
-      "Add a go-to coding playlist",
-      "Add a live performance or genre",
+      "Persian Hip-Hop — Old-School Classics & New-Wave",
+      "Nostalgic Persian Music & Timeless Classics",
+      "Writing Persian Rap Lyrics",
+      "DJing Practice & Mixing Exercises",
     ],
-    isPlaceholder: true,
+    isPlaceholder: false,
   },
   {
     id: "games-curiosities",

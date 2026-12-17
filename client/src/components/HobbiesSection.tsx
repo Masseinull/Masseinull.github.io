@@ -6,7 +6,6 @@ import {
   Film,
   Gamepad2,
   Music,
-  PenLine,
   Trophy,
 } from "lucide-react";
 import { HOBBIES, HOBBIES_SECTION, type HobbyIconName } from "@/data/hobbies";
@@ -22,30 +21,19 @@ const ICON_MAP: Record<HobbyIconName, typeof Film> = {
 };
 
 export function HobbiesSection() {
-  const hasPlaceholders = HOBBIES.some((card) => card.isPlaceholder);
-
   return (
     <section id="hobbies" className="border-b border-border bg-card/35 py-16 sm:py-22">
       <div className="editorial-container">
-        <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between border-b border-border pb-6 mb-10">
-          <div>
-            <p className="font-meta text-xs uppercase text-primary mb-2">
-              {HOBBIES_SECTION.eyebrow}
-            </p>
-            <h2 className="font-editorial text-3xl sm:text-4xl font-normal tracking-tight text-foreground">
-              {HOBBIES_SECTION.heading}
-            </h2>
-            <p className="mt-2 max-w-2xl text-sm text-muted-foreground leading-relaxed">
-              {HOBBIES_SECTION.intro}
-            </p>
-          </div>
-
-          {hasPlaceholders && (
-            <div className="inline-flex items-center gap-2 self-start md:self-auto rounded-sm border border-dashed border-primary/50 bg-accent/60 px-3 py-1.5 font-meta text-[11px] text-accent-foreground">
-              <PenLine className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-              <span>Editable corner · client/src/data/hobbies.ts</span>
-            </div>
-          )}
+        <div className="border-b border-border pb-6 mb-10">
+          <p className="font-meta text-xs uppercase text-primary mb-2">
+            {HOBBIES_SECTION.eyebrow}
+          </p>
+          <h2 className="font-editorial text-3xl sm:text-4xl font-normal tracking-tight text-foreground">
+            {HOBBIES_SECTION.heading}
+          </h2>
+          <p className="mt-2 max-w-2xl text-sm text-muted-foreground leading-relaxed">
+            {HOBBIES_SECTION.intro}
+          </p>
         </div>
 
         <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
