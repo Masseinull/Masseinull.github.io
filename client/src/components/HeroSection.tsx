@@ -56,9 +56,8 @@ export function HeroSection() {
               {PROFILE.lastName}
             </h1>
 
-            <p className="mt-5 font-editorial text-xl sm:text-2xl leading-snug text-foreground/90">
-              {PROFILE.headlineLead}{" "}
-              <span className="italic text-muted-foreground">{PROFILE.headlineEmphasis}</span>
+            <p className="mt-5 font-editorial italic text-xl sm:text-2xl leading-snug text-muted-foreground">
+              {PROFILE.headlineLead} {PROFILE.headlineEmphasis}
             </p>
 
             <p className="mt-5 max-w-2xl text-sm sm:text-base leading-relaxed text-muted-foreground">
