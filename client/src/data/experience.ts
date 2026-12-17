@@ -61,7 +61,7 @@ export const EXPERIENCES: ExperienceItem[] = [
     period: "Jan 2025 – Apr 2026",
     type: "Teaching",
     bullets: [
-      "Supported undergraduate labs, office hours, and grading across Algorithms and Software Design, Intro to Software Development (Java-focused), and Applied Cryptography.",
+      "Supported undergraduate labs, office hours, and grading across Algorithms and Software Design, Intro to Software Development (Java-focused), Applied Cryptography, and Computer Security and Network.",
     ],
   },
   {
