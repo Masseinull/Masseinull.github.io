@@ -38,7 +38,7 @@ export const PROFILE = {
   roleTitle: "AI Researcher & Software Systems Engineer",
   headlineLead: "Building interpretable AI",
   headlineEmphasis: "and resilient software systems.",
-  bio: "I am an MSc Computer Science candidate at McMaster University (4.0 GPA) and a Service Delivery Intern at Ericsson. My work sits at the intersection of Human-Centered AI, LLM-powered system diagnostics, and evolutionary computation—turning complex research models into usable, reliable engineering tools.",
+  bio: "I am an MSc Computer Science candidate at McMaster University and a Service Delivery Intern at Ericsson. My work sits at the intersection of Human-Centered AI, LLM-powered system diagnostics, and evolutionary computation—turning complex research models into usable, reliable engineering tools.",
 
   // Status indicator in the hero dossier card
   status: {
