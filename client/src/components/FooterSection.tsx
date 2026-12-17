@@ -67,7 +67,7 @@ export function FooterSection() {
         <div className="mt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 font-meta text-[11px] text-muted-foreground">
           <p>
             © {year} {PROFILE.firstName} ({PROFILE.preferredName}) {PROFILE.lastName} ·{" "}
-            {FOOTER_CONFIG.targetDomain}
+            {FOOTER_CONFIG.targetDomain} · @Masseinull · Massein · Masseinal
           </p>
           <p>{FOOTER_CONFIG.builtWithNote}</p>
         </div>
