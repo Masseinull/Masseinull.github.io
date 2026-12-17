@@ -38,13 +38,35 @@ export const PROJECT_CATEGORIES: ProjectCategory[] = [
 
 export const PROJECTS: ProjectItem[] = [
   {
-    id: "gp-football-xg",
+    id: "bert-rca-logs",
     index: "P—01",
+    title: "Automated Root Cause Analysis on System Logs",
+    subtitle: "BSc Thesis Research · Shahid Beheshti University",
+    period: "Jul 2023 – Feb 2024",
+    category: "Research & NLP",
+    featured: true,
+    summary:
+      "Fine-tuned bert-base-uncased for multi-class AIOps root cause detection on LogHub Hadoop cluster logs (Machine Down, Network Disconnection, Disk Full). Defended with full mark and nominated for Best BSc Project.",
+    metric: {
+      value: "76% / 82%",
+      label: "Validation accuracy (baseline / SMOTE)",
+    },
+    highlights: [
+      "Built an end-to-end log cleaning, parsing, and overlapping 512-token chunking pipeline to preserve context across large Hadoop log files.",
+      "Evaluated class weighting, random oversampling, and SMOTE to mitigate severe error-class imbalance in PyTorch (AdamW + CrossEntropyLoss).",
+      "Achieved 70% test accuracy and 76% validation accuracy (up to 82% validation accuracy under SMOTE experiments).",
+    ],
+    stack: ["Python", "PyTorch", "BERT", "Hugging Face", "SMOTE", "AIOps", "LogHub"],
+    repoUrl: "https://github.com/Masseinull/RCA-BSc-thesis-project",
+    repoLabel: "Masseinull/RCA-BSc-thesis-project",
+  },
+  {
+    id: "gp-football-xg",
+    index: "P—02",
     title: "Evolving High-xG Attacking Strategies in Football with Genetic Programming",
     subtitle: "Evolutionary Computing · McMaster University",
     period: "Fall 2025",
     category: "AI & ML",
-    featured: true,
     summary:
       "A Genetic Programming framework that evolves human-readable decision-tree policies inside the Google Research Football simulator, explicitly optimizing Expected Goals (xG) rather than raw shot volume.",
     metric: {
@@ -54,7 +76,7 @@ export const PROJECTS: ProjectItem[] = [
     highlights: [
       "Encoded ball-carrier policies as compact IF–THEN–ELSE decision trees over spatial and tactical features (ball coordinates, defender/teammate distances, pass counts).",
       "Designed an xG-based fitness function accounting for shot distance, angle, and defensive pressure to discourage speculative long shots.",
-      "Applied tournament selection, subtree crossover, Gaussian threshold mutation, and elitism in `academy_3_vs_1_with_keeper`, producing visualizable tactical trees.",
+      "Applied tournament selection, subtree crossover, Gaussian threshold mutation, and elitism in academy_3_vs_1_with_keeper, producing visualizable tactical trees.",
     ],
     stack: [
       "Python",
@@ -67,28 +89,6 @@ export const PROJECTS: ProjectItem[] = [
     ],
     repoUrl: "https://github.com/Masseinull/Evolve-high-xG-scenarios-using-GP",
     repoLabel: "Masseinull/Evolve-high-xG-scenarios-using-GP",
-  },
-  {
-    id: "bert-rca-logs",
-    index: "P—02",
-    title: "Automated Root Cause Analysis on System Logs",
-    subtitle: "BSc Thesis Research · Shahid Beheshti University",
-    period: "Jul 2023 – Feb 2024",
-    category: "Research & NLP",
-    summary:
-      "Fine-tuned `bert-base-uncased` for multi-class AIOps root cause detection on LogHub Hadoop cluster logs (Machine Down, Network Disconnection, Disk Full). Defended with full mark and nominated for Best BSc Project.",
-    metric: {
-      value: "76% / 82%",
-      label: "Validation accuracy (baseline / SMOTE)",
-    },
-    highlights: [
-      "Built an end-to-end log cleaning, parsing, and overlapping 512-token chunking pipeline to preserve context across large Hadoop log files.",
-      "Evaluated class weighting, random oversampling, and SMOTE to mitigate severe error-class imbalance in PyTorch (`AdamW` + `CrossEntropyLoss`).",
-      "Achieved 70% test accuracy and 76% validation accuracy (up to 82% validation accuracy under SMOTE experiments).",
-    ],
-    stack: ["Python", "PyTorch", "BERT", "Hugging Face", "SMOTE", "AIOps", "LogHub"],
-    repoUrl: "https://github.com/Masseinull/RCA-BSc-thesis-project",
-    repoLabel: "Masseinull/RCA-BSc-thesis-project",
   },
   {
     id: "human-ai-poetry",
